@@ -150,6 +150,7 @@ An indie hacker is an independent creator who builds projects and makes money in
 
 - [Awesome Indie](https://github.com/mezod/awesome-indie)
 - [Awesome Startup](https://github.com/KrishMunot/awesome-startup)
+- [Awesome Direct Career Portals](https://github.com/Tivrin/awesome-direct-career-portals) - Daily auto-updated directory of 550+ direct employer career portals with live open role counts.
 
 <details>
 <summary>🗄️ 1 archived list (removed from the list)</summary>
